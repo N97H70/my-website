@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Portfolio</title>
+
+    <style>
+        body {
+            background: linear-gradient(to right, #4facfe, #ff9ad5);
+            font-family: Arial;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+        }
+
+        /* 🔥 CARD ANIMATION */
+        .card {
+            background-color: white;
+            width: 320px;
+            margin: 50px auto;
+            padding: 20px;
+            border-radius: 20px;
+            box-shadow: 0px 4px 15px rgba(0,0,0,0.2);
+            text-align: center;
+
+            animation: fadeIn 1.5s ease-in-out;
+        }
+
+        /* 🎬 FADE EFFECT */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* 🖼️ IMAGE EFFECT */
+        img {
+            width: 120px;
+            border-radius: 50%;
+            margin-bottom: 10px;
+            border: 3px solid #ff9ad5;
+            transition: transform 0.3s;
+        }
+
+        img:hover {
+            transform: scale(1.1);
+        }
+
+        /* ✨ TEXT */
+        h1 {
+            color: #4facfe;
+            margin: 10px 0;
+            transition: 0.3s;
+        }
+
+        h1:hover {
+            text-shadow: 0px 0px 10px #ff6fa5;
+        }
+
+        .role {
+            color: #ff6fa5;
+            font-size: 16px;
+            margin-bottom: 10px;
+        }
+
+        p {
+            color: #333;
+            font-size: 14px;
+        }
+
+        h2 {
+            color: #ff6fa5;
+            margin-top: 20px;
+        }
+
+        ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        li {
+            margin: 5px 0;
+        }
+
+        /* 🔘 BUTTON EFFECT */
+        button {
+            background: linear-gradient(to right, #4facfe, #ff6fa5);
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 20px;
+            margin-top: 10px;
+            cursor: pointer;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        button:hover {
+            transform: scale(1.1);
+            box-shadow: 0px 5px 15px rgba(0,0,0,0.3);
+        }
+
+        .contact-info {
+            margin-top: 10px;
+            font-size: 14px;
+            color: #555;
+        }
+    </style>
+
+</head>
+
+
+<body>
+
+<div class="card">
+
+    <img src="photo.jpg.jpg">
+
+    <h1>Niharika Yadav</h1>
+
+    <p class="role"><span id="typing"></span></p>
+
+    <p>Learning DevOps | Cloud | Cybersecurity</p>
+
+    <h2>My Skills</h2>
+    <ul>
+        <li>HTML (Beginner)</li>
+        <li>Cloud Computing</li>
+        <li>DevOps Basics</li>
+        <li>Cybersecurity Fundamentals</li>
+    </ul>
+
+    <h2>Contact Me</h2>
+
+    <a href="mailto:niharikayaduwanshi236@gmail.com">
+        <button>Email Me</button>
+    </a>
+
+    <div class="contact-info">
+        📞 9770706791 <br>
+        📧 niharikayaduwanshi236@gmail.com
+    </div>
+
+</div>
+<script>
+    const text = "Aspiring Developer 💻 | DevOps | Cloud | Cybersecurity";
+    let index = 0;
+
+    function typeEffect() {
+        if (index < text.length) {
+            document.getElementById("typing").innerHTML += text.charAt(index);
+            index++;
+            setTimeout(typeEffect, 80);
+        }
+    }
+
+    typeEffect();
+</script>
+</body>
+</html>
